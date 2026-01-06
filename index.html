@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <title>Receipt</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<h2>Input Commission</h2>
+
+<input id="item" placeholder="Nama item">
+<input id="price" type="number" placeholder="Harga">
+<input id="qty" type="number" placeholder="Qty">
+
+<button type="button" onclick="tambah()">Tambah</button>
+<button type="button" onclick="download()">Download</button>
+
+<div id="receipt" class="receipt">
+  <h3>RECEIPT</h3>
+  <p id="meta" class="meta"></p>
+  <ul id="list"></ul>
+  <p class="line">--------------------------</p>
+  <p>Total: Rp <span id="total">0</span></p>
+  <p style="text-align:center;font-size:11px;">THANK YOU</p>
+</div>
+
+<script src="https://cdn.jsdelivr.net/npm/html2canvas@1.4.1/dist/html2canvas.min.js"></script>
+<script src="script.js"></script>
+</body>
+</html>
